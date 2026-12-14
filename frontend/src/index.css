@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "./styles/portal.css";
+
+@theme {
+  --color-unam: #003d79;
+  --color-unam-deep: #002b5c;
+  --color-gold: #d59f0f;
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+body.is-admin {
+  background: #f4f7fb;
+  color: #1a1a1a;
+}
+
+body.is-admin a {
+  color: #003d79;
+}
+
+.published-links {
+  max-width: 720px;
+  margin: 28px 0 0;
+}
+
+.published-links ul {
+  margin: 8px 0 0;
+  padding-left: 1.1rem;
+}
+
+.published-links a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}

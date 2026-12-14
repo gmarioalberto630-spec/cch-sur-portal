@@ -1,0 +1,9 @@
+target
+.env
+.git
+*.md
+docs
+.gitignore
+Dockerfile
+fly.toml
+.dockerignore
