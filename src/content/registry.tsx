@@ -24,7 +24,7 @@ function BannerAviso({ item }: BlockProps) {
 }
 
 function TarjetaConvocatoria({ item }: BlockProps) {
-  const deadline = text(item.payload, 'deadline')
+  const deadline = text(item.payload, 'closes_at') ?? text(item.payload, 'deadline')
   return (
     <>
       <time>{deadline ? `Cierra ${deadline}` : kicker(item, 'Convocatoria')}</time>
@@ -40,7 +40,7 @@ function ListaEnlaces({ item }: BlockProps) {
     if (!entry || typeof entry !== 'object') return []
     const record = entry as Record<string, unknown>
     const label = text(record, 'label')
-    const href = text(record, 'href')
+    const href = text(record, 'url') ?? text(record, 'href')
     if (!label || !href) return []
     return [{ label, href }]
   })
@@ -83,5 +83,14 @@ export function ContentBlock({ item }: BlockProps) {
 }
 
 export function blockHref(item: PublicContentItem) {
-  return text(item.payload, 'href') ?? `/${item.secretariat_slug}/${item.slug}`
+  return (
+    text(item.payload, 'href') ??
+    text(item.payload, 'external_url') ??
+    text(item.payload, 'document_url') ??
+    `/${item.secretariat_slug}/${item.slug}`
+  )
+}
+
+export function blockImage(item: PublicContentItem) {
+  return text(item.payload, 'image_url')
 }

@@ -1,38 +1,43 @@
-# Dependencies & builds
-node_modules/
-frontend/node_modules/
-frontend/dist/
-frontend/dist-ssr/
-backend/target/
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
 *.local
 
 # Env / secrets
 .env
 .env.*
 !.env.example
-*.db
 
-# Tooling / local IDE
+# Editor / local tooling
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
 .agents/
 .cursor/
 .impeccable/
-.vscode/
-.idea/
-.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 
-# Playwright
+.vercel
+
+# Playwright leftovers
 /test-results/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
-
-# Nested prototype repo (already on GitHub as cch-sur-portada)
-prototipo/
-
-# Logs
-logs/
-*.log
-npm-debug.log*
-yarn-debug.log*
-pnpm-debug.log*
+playwright.config.ts
+skills-lock.json

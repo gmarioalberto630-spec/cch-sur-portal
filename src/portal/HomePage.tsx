@@ -1,11 +1,19 @@
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { ContentBlock, blockHref } from '../content/registry'
+import { ContentBlock, blockHref, blockImage } from '../content/registry'
 import { usePublicContent } from '../content/usePublicContent'
 import { useMotion } from './motion'
 import { placeholder } from './placeholders'
 import { useAudiencePin } from './useAudiencePin'
 import { useNewsTrack } from './useNewsTrack'
+
+const CARD_PLACEMENTS = new Set([
+  'home.landing',
+  'home.avisos',
+  'home.convocatorias',
+  'avisos',
+  'landing',
+])
 
 const FALLBACK_NOTICES = [
   { date: '2026-01-01', title: 'Jornada de bienestar estudiantil', fill: '#c5d0dc' },
@@ -27,8 +35,11 @@ export function HomePage() {
   const { audienceRef, trackRef } = useAudiencePin(reduced)
   const newsRef = useRef<HTMLDivElement>(null)
   const content = usePublicContent()
-  const published = (content.data?.items ?? []).filter((item) => item.placement_key === 'avisos')
-  const cards = published.filter((item) => item.component_type_key !== 'lista_enlaces')
+  const published = content.data?.items ?? []
+  const cards = published.filter(
+    (item) =>
+      CARD_PLACEMENTS.has(item.placement_key) && item.component_type_key !== 'lista_enlaces',
+  )
   const lists = published.filter((item) => item.component_type_key === 'lista_enlaces')
   const { atStart, atEnd, step } = useNewsTrack(newsRef, reduced, cards.length || FALLBACK_NOTICES.length)
 
@@ -146,7 +157,10 @@ export function HomePage() {
                   </span>
                   <img
                     className="ph"
-                    src={placeholder(['#c5d0dc', '#b7c4d4', '#a9b8c9'][index % 3] ?? '#c5d0dc')}
+                    src={
+                      blockImage(item) ??
+                      placeholder(['#c5d0dc', '#b7c4d4', '#a9b8c9'][index % 3] ?? '#c5d0dc')
+                    }
                     alt=""
                   />
                 </a>

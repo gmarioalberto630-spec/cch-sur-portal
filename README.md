@@ -1,24 +1,26 @@
-# Portal institucional CCH Sur
+# cch-sur-portal
 
-Monorepo del portal autoadministrable del plantel.
+SPA del portal institucional CCH Sur (Vite + React + TypeScript).
 
-| Carpeta | Rol |
-| --- | --- |
-| `frontend/` | SPA Vite + React + TypeScript (portal público + acceso al panel) |
-| `backend/` | API Axum + SQLx + PostgreSQL (esquema, rutas y autorización) |
+API (repo aparte): [cch-sur-api](https://github.com/gmarioalberto630-spec/cch-sur-api).
 
-El prototipo HTML estático vive en su propio repo: [cch-sur-portada](https://github.com/gmarioalberto630-spec/cch-sur-portada).
+## Stack
 
-## Frontend
+Vite, React, TypeScript, Tailwind CSS, React Router, TanStack Query, React Hook Form y Zod.
+
+La portada usa `src/styles/portal.css`. Los avisos publicados salen de `GET /api/v1/public/content` (`banner_aviso`, `tarjeta_convocatoria`, `lista_enlaces`). Si la API no está, se muestra el relleno de la maqueta.
+
+## Local
 
 ```bash
-cd frontend
 npm install
 npm run dev
 ```
 
-Abre http://127.0.0.1:5173/ — reenvía `/api` a `http://127.0.0.1:8080`.
+Abre http://127.0.0.1:5173/
 
-## Backend
+- `/` portada
+- `/alumnos` vista de alumnos
+- `/admin/login` acceso al panel
 
-Ver `backend/docs/API_DESIGN.md` y `backend/migrations/001_initial_schema.sql`.
+El dev server reenvía `/api` a `http://127.0.0.1:8080`.

@@ -14,6 +14,7 @@ const FACULTIES: Record<string, string[]> = {
     'El rechazo exige un motivo visible para el departamento.',
   ],
   INFO_DEPT_SUPERVISOR: [
+    'Crear y publicar contenido de la landing (depto Info).',
     'Ver lo publicado en todo el plantel.',
     'Retirar contenido con un motivo obligatorio.',
   ],
