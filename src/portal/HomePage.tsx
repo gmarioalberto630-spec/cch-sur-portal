@@ -1,47 +1,62 @@
 import { useEffect, useRef } from 'react'
-import { Link } from 'react-router-dom'
-import { ContentBlock, blockHref, blockImage } from '../content/registry'
-import { usePublicContent } from '../content/usePublicContent'
-import { useMotion } from './motion'
 import { placeholder } from './placeholders'
+import { useMotion } from './motion'
 import { useAudiencePin } from './useAudiencePin'
 import { useNewsTrack } from './useNewsTrack'
+import {
+  infoGeneral,
+  recursosAlumno,
+  publicaciones,
+  gacetas,
+  cardLabel,
+  type ScrapedCard,
+} from '../content/cchSurData'
 
-const CARD_PLACEMENTS = new Set([
-  'home.landing',
-  'home.avisos',
-  'home.convocatorias',
-  'avisos',
-  'landing',
-])
-
-const FALLBACK_NOTICES = [
-  { date: '2026-01-01', title: 'Jornada de bienestar estudiantil', fill: '#c5d0dc' },
-  { date: '2026-01-02', title: 'Convocatoria de becas 2026', fill: '#b7c4d4' },
-  { date: '2026-01-03', title: 'Talleres culturales del semestre', fill: '#a9b8c9' },
+const TOPIC_STYLES = [
+  { dot: '#d59f0f', photo: 'linear-gradient(135deg,#003d79,#d59f0f)' },
+  { dot: '#3d8fd8', photo: 'linear-gradient(135deg,#3f5f82,#3d8fd8)' },
+  { dot: '#2f9e6b', photo: 'linear-gradient(135deg,#2f9e6b,#003d79)' },
+  { dot: '#b10025', photo: 'linear-gradient(135deg,#b10025,#003d79)' },
+  { dot: '#5b7a9d', photo: 'linear-gradient(135deg,#5b7a9d,#002b5c)' },
+  { dot: '#003d79', photo: 'linear-gradient(135deg,#002b5c,#3f5f82)' },
 ]
 
-const TOPICS = [
-  { title: 'Sección uno', text: 'Avisos y noticias del plantel.', href: '/#avisos', dot: '#d59f0f', photo: 'linear-gradient(135deg,#003d79,#d59f0f)' },
-  { title: 'Sección dos', text: 'Áreas académicas y coordinaciones.', href: '/#avisos', dot: '#3d8fd8', photo: 'linear-gradient(135deg,#3f5f82,#3d8fd8)' },
-  { title: 'Sección tres', text: 'Deportes, cultura y recreación.', href: '/#avisos', dot: '#2f9e6b', photo: 'linear-gradient(135deg,#2f9e6b,#003d79)' },
-  { title: 'Sección cuatro', text: 'Actividades y experiencias del plantel.', href: '/#experiencia', dot: '#b10025', photo: 'linear-gradient(135deg,#b10025,#003d79)' },
-  { title: 'Sección cinco', text: 'Contacto y trámites escolares.', href: '/#correo', dot: '#5b7a9d', photo: 'linear-gradient(135deg,#5b7a9d,#002b5c)' },
-  { title: 'Sección seis', text: 'Cómo llegar y datos del plantel.', href: '/#ubicacion', dot: '#003d79', photo: 'linear-gradient(135deg,#002b5c,#3f5f82)' },
-]
+function externalProps(href: string) {
+  if (/^https?:\/\//i.test(href)) return { target: '_blank' as const, rel: 'noopener noreferrer' }
+  return {}
+}
+
+function NewsCard({ card }: { card: ScrapedCard }) {
+  return (
+    <a className="news" href={card.enlace} {...externalProps(card.enlace)}>
+      <span className="news-copy">
+        <time>{cardLabel(card)}</time>
+        <h3>{card.titulo}</h3>
+        <span className="news-go" aria-hidden="true">→</span>
+      </span>
+      <img
+        className="ph"
+        src={card.imagen || placeholder('#c5d0dc')}
+        alt={card.imagen_alt || ''}
+        loading="lazy"
+        decoding="async"
+        onError={(e) => { e.currentTarget.src = placeholder('#c5d0dc') }}
+      />
+    </a>
+  )
+}
 
 export function HomePage() {
   const { reduced, booted } = useMotion()
   const { audienceRef, trackRef } = useAudiencePin(reduced)
-  const newsRef = useRef<HTMLDivElement>(null)
-  const content = usePublicContent()
-  const published = content.data?.items ?? []
-  const cards = published.filter(
-    (item) =>
-      CARD_PLACEMENTS.has(item.placement_key) && item.component_type_key !== 'lista_enlaces',
-  )
-  const lists = published.filter((item) => item.component_type_key === 'lista_enlaces')
-  const { atStart, atEnd, step } = useNewsTrack(newsRef, reduced, cards.length || FALLBACK_NOTICES.length)
+
+  const pubsRef = useRef<HTMLDivElement>(null)
+  const gacetasRef = useRef<HTMLDivElement>(null)
+  const pubs = useNewsTrack(pubsRef, reduced, publicaciones.length)
+  const gac = useNewsTrack(gacetasRef, reduced, gacetas.length)
+
+  const infoCards = infoGeneral.slice(0, 6)
+  const recursoCards = recursosAlumno.slice(0, 6)
 
   useEffect(() => {
     const mosaic = document.querySelector('#vista-inicio .mosaic')
@@ -84,8 +99,8 @@ export function HomePage() {
             Un espacio para aprender, crear y participar. Consulta avisos, trámites y la vida del plantel en un solo lugar.
           </p>
           <p className="hero-cta">
-            <a className="who" href="#avisos">
-              Ver avisos <i aria-hidden="true">→</i>
+            <a className="who" href="#informacion-general">
+              Ver información <i aria-hidden="true">→</i>
             </a>
           </p>
         </div>
@@ -95,119 +110,126 @@ export function HomePage() {
         <div className="audience" id="audience" ref={audienceRef}>
           <div className="audience-pin">
             <h2 className="block-title" id="audience-title">¿Qué buscas hoy?</h2>
-            <p className="section-intro">Encuentra la información que necesitas según tu perfil.</p>
+            <p className="section-intro">Accesos directos a las secciones principales del plantel.</p>
             <div className="audience-viewport">
               <div className="audience-track" ref={trackRef}>
-                <Link className="clip" to="/alumnos">
-                  <strong>Soy alumno</strong>
-                  <span>Servicios escolares, bienestar y recursos del plantel.</span>
-                </Link>
-                <a className="clip paper" href="#avisos">
-                  <strong>Soy aspirante</strong>
-                  <span>Requisitos, fechas y todo sobre el ingreso.</span>
+                <a className="clip" href="#informacion-general">
+                  <strong>Información General</strong>
+                  <span>Avisos, convocatorias y comunicados del plantel.</span>
                 </a>
-                <a className="clip deep" href="#experiencia">
-                  <strong>Soy familia</strong>
-                  <span>Acompañamiento y servicios para las familias.</span>
+                <a className="clip paper" href="#recursos-alumno">
+                  <strong>Recursos para el Alumno</strong>
+                  <span>Materiales, guías y apoyos para tu formación.</span>
                 </a>
-                <a className="clip slate" href="#correo">
-                  <strong>Soy personal</strong>
-                  <span>Herramientas y recursos para la labor docente.</span>
+                <a className="clip deep" href="#publicaciones">
+                  <strong>Publicaciones</strong>
+                  <span>Revistas y materiales editoriales del plantel.</span>
+                </a>
+                <a className="clip slate" href="#gacetas">
+                  <strong>Gacetas UNAM</strong>
+                  <span>Medios y gacetas de la comunidad universitaria.</span>
                 </a>
               </div>
             </div>
           </div>
         </div>
         <p className="who-wrap">
-          <a className="who" href="#avisos">
-            Ver avisos <i aria-hidden="true">→</i>
+          <a className="who" href="#informacion-general">
+            Ver información <i aria-hidden="true">→</i>
           </a>
         </p>
       </section>
 
-      <section className="section topics" aria-labelledby="topics-title">
-        <h2 className="block-title" id="topics-title">Secciones del plantel</h2>
-        <p className="section-intro">Espacios, servicios y áreas que hacen vida en el plantel.</p>
+      <section className="section topics" id="informacion-general" aria-labelledby="topics-title">
+        <h2 className="block-title" id="topics-title">Información general</h2>
+        <p className="section-intro">Comunicados y avisos destacados del plantel.</p>
         <div className="mosaic">
-          {TOPICS.map((topic) => (
-            <a
-              className="topic"
-              key={topic.title}
-              style={{ ['--dot' as string]: topic.dot, ['--photo' as string]: topic.photo }}
-              href={topic.href}
-            >
-              <strong>{topic.title}</strong>
-              <small>{topic.text}</small>
-            </a>
+          {infoCards.map((card, index) => {
+            const style = TOPIC_STYLES[index % TOPIC_STYLES.length]
+            return (
+              <a
+                className="topic"
+                key={`${card.tarjeta_num}-${card.titulo}`}
+                style={{
+                  ['--dot' as string]: style.dot,
+                  ['--photo' as string]: card.imagen ? `url(${card.imagen})` : style.photo,
+                }}
+                href={card.enlace}
+                {...externalProps(card.enlace)}
+              >
+                <strong>{card.titulo}</strong>
+                <small>{cardLabel(card)}</small>
+              </a>
+            )
+          })}
+        </div>
+      </section>
+
+      <section className="section topics" id="recursos-alumno" aria-labelledby="recursos-title">
+        <h2 className="block-title" id="recursos-title">Recursos para el Alumno</h2>
+        <p className="section-intro">Materiales, plataformas y apoyos para tu formación en el CCH Sur.</p>
+        <div className="mosaic">
+          {recursoCards.map((card, index) => {
+            const style = TOPIC_STYLES[index % TOPIC_STYLES.length]
+            return (
+              <a
+                className="topic"
+                key={`${card.tarjeta_num}-${card.titulo}`}
+                style={{
+                  ['--dot' as string]: style.dot,
+                  ['--photo' as string]: card.imagen ? `url(${card.imagen})` : style.photo,
+                }}
+                href={card.enlace}
+                {...externalProps(card.enlace)}
+              >
+                <strong>{card.titulo}</strong>
+                <small>{cardLabel(card)}</small>
+              </a>
+            )
+          })}
+        </div>
+      </section>
+
+      <section className="section carousel-section" id="publicaciones" aria-labelledby="pubs-title">
+        <div className="head-row">
+          <h2 className="block-title" id="pubs-title">Publicaciones</h2>
+          <p className="section-intro">Revistas, boletines y materiales editoriales del plantel.</p>
+        </div>
+        <div className="track track-compact" tabIndex={0} ref={pubsRef}>
+          {publicaciones.map((card) => (
+            <NewsCard key={`${card.tarjeta_num}-${card.titulo}`} card={card} />
           ))}
         </div>
+        <div className="controls">
+          <button type="button" aria-label="Anterior" disabled={pubs.atStart} onClick={() => pubs.step(-1)}>←</button>
+          <button type="button" aria-label="Siguiente" disabled={pubs.atEnd} onClick={() => pubs.step(1)}>→</button>
+        </div>
       </section>
 
-      <section className="section" id="avisos" aria-labelledby="news-title">
+      <section className="section carousel-section" id="gacetas" aria-labelledby="gacetas-title">
         <div className="head-row">
-          <h2 className="block-title" id="news-title">Avisos vigentes</h2>
-          <p className="section-intro">Convocatorias, fechas y novedades de la comunidad.</p>
+          <h2 className="block-title" id="gacetas-title">Gacetas UNAM</h2>
+          <p className="section-intro">Medios y gacetas de la comunidad universitaria.</p>
         </div>
-        <div className="track" tabIndex={0} ref={newsRef}>
-          {cards.length > 0
-            ? cards.map((item, index) => (
-                <a className="news" key={item.block_id} href={blockHref(item)}>
-                  <span className="news-copy">
-                    <ContentBlock item={item} />
-                  </span>
-                  <img
-                    className="ph"
-                    src={
-                      blockImage(item) ??
-                      placeholder(['#c5d0dc', '#b7c4d4', '#a9b8c9'][index % 3] ?? '#c5d0dc')
-                    }
-                    alt=""
-                  />
-                </a>
-              ))
-            : FALLBACK_NOTICES.map((notice) => (
-                <a className="news" key={notice.title} href="#avisos">
-                  <span className="news-copy">
-                    <time dateTime={notice.date}>Categoría</time>
-                    <h3>{notice.title}</h3>
-                    <span className="news-go" aria-hidden="true">→</span>
-                  </span>
-                  <img className="ph" src={placeholder(notice.fill)} alt="" />
-                </a>
-              ))}
+        <div className="track track-compact" tabIndex={0} ref={gacetasRef}>
+          {gacetas.map((card) => (
+            <NewsCard key={`${card.tarjeta_num}-${card.titulo}`} card={card} />
+          ))}
         </div>
         <div className="controls">
-          <button type="button" aria-label="Anterior" disabled={atStart} onClick={() => step(-1)}>←</button>
-          <button type="button" aria-label="Siguiente" disabled={atEnd} onClick={() => step(1)}>→</button>
+          <button type="button" aria-label="Anterior" disabled={gac.atStart} onClick={() => gac.step(-1)}>←</button>
+          <button type="button" aria-label="Siguiente" disabled={gac.atEnd} onClick={() => gac.step(1)}>→</button>
         </div>
-        {lists.map((item) => (
-          <ContentBlock key={item.block_id} item={item} />
-        ))}
       </section>
 
-      <section className="experience" id="experiencia" aria-labelledby="experience-title">
-        <img className="ph" src={placeholder('#003d79', 1600, 900)} alt="" />
+      <section className="experience experience-solid" id="experiencia" aria-labelledby="experience-title">
         <div className="experience-copy">
           <h2 className="block-title" id="experience-title">Vive la experiencia CCH</h2>
           <p>Un plantel con historia, arte y comunidad. Descubre los espacios que lo hacen único.</p>
         </div>
-        <a className="who" href="#experiencia">
-          Ver más <i aria-hidden="true">→</i>
+        <a className="who" href="#ubicacion">
+          Ver ubicación <i aria-hidden="true">→</i>
         </a>
-      </section>
-
-      <section className="band" id="correo" aria-labelledby="correo-title">
-        <div className="band-copy">
-          <h2 className="block-title" id="correo-title">Recursos para tu día a día</h2>
-          <p>Consulta guías, trámites y materiales de apoyo en un solo lugar.</p>
-          <a className="who" href="#correo">
-            Ir al recurso <i aria-hidden="true">→</i>
-          </a>
-        </div>
-        <div className="band-media">
-          <img className="ph" src={placeholder('#c5d0dc')} alt="" />
-          <img className="ph" src={placeholder('#b7c4d4')} alt="" />
-        </div>
       </section>
     </div>
   )

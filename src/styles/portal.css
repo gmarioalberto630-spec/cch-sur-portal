@@ -1569,3 +1569,98 @@
       #alumnos .topic:hover::before { transform: none; }
       #alumnos .person:hover img { transform: none; }
     }
+
+/* Compact carousel cards: 3 per view on desktop, blue background to define card bounds */
+.carousel-section .track-compact .news {
+  background: var(--ink);
+  color: #fff;
+  border-radius: 18px;
+  padding: 16px;
+  min-height: 220px;
+  align-items: stretch;
+}
+.carousel-section .track-compact .news-copy {
+  padding: 4px 4px 4px 0;
+}
+.carousel-section .track-compact .news time {
+  color: rgba(255,255,255,0.78);
+  font-size: 0.78rem;
+}
+.carousel-section .track-compact .news h3 {
+  color: #fff;
+  font-size: 1.02rem;
+  line-height: 1.35;
+}
+.carousel-section .track-compact .news-go {
+  background: rgba(255,255,255,0.18);
+  color: #fff;
+  width: 38px;
+  height: 38px;
+}
+.carousel-section .track-compact .news img {
+  min-height: 140px;
+  border-radius: 12px;
+  aspect-ratio: 4 / 3;
+}
+.carousel-section .track-compact .news:hover h3 {
+  text-decoration-color: rgba(255,255,255,0.8);
+}
+
+@media (min-width: 760px) {
+  .carousel-section .track-compact .news {
+    flex-basis: calc(50% - 10px);
+  }
+}
+@media (min-width: 1200px) {
+  .carousel-section .track-compact .news {
+    flex-basis: calc(33.333% - 12px);
+  }
+}
+@media (max-width: 640px) {
+  .carousel-section .track-compact .news {
+    grid-template-columns: 1fr;
+    padding: 14px;
+  }
+  .carousel-section .track-compact .news img {
+    height: 160px;
+  }
+}
+
+/* Footer socials */
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 14px;
+}
+.footer-socials a {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.footer-socials a:hover { color: var(--deep); }
+
+/* Experience moved to end: solid color (no photo) */
+.experience.experience-solid {
+  min-height: 320px;
+  background: var(--deep);
+  align-items: center;
+  justify-content: center;
+}
+.experience.experience-solid .experience-copy {
+  background: none;
+  text-align: center;
+  padding: 56px 36px 72px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.experience.experience-solid .block-title,
+.experience.experience-solid p {
+  margin-left: auto;
+  margin-right: auto;
+}
+.experience.experience-solid .experience-copy p {
+  color: #e8eef5;
+}

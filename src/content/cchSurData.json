@@ -1,0 +1,1065 @@
+{
+  "sitio": {
+    "url_inicial": "https://www.cch-sur.unam.mx/",
+    "url_final": "https://www.cch-sur.unam.mx/",
+    "dominio": "www.cch-sur.unam.mx",
+    "fecha_extraccion": "2026-12-15T23:16:25.089587-06:00",
+    "modo": "pagina_unica"
+  },
+  "navegacion": [
+    {
+      "tipo": "barra_navegacion",
+      "nombre": "main-nav",
+      "secciones": [
+        {
+          "seccion": "Alumnos",
+          "url": null,
+          "sub_secciones": [
+            {
+              "sub_seccion": "Plataforma",
+              "url": "https://plataforma.cch.unam.mx/estudiantil/"
+            },
+            {
+              "sub_seccion": "Control Escolar",
+              "url": "http://132.248.86.150"
+            },
+            {
+              "sub_seccion": "Historial Academico",
+              "url": "https://www.dgae-siae.unam.mx/www_gate.php"
+            },
+            {
+              "sub_seccion": "Guías",
+              "url": "https://www.cch-sur.unam.mx/Guías de Estudio/frame_guias.html"
+            },
+            {
+              "sub_seccion": "Recursos de Profesores",
+              "url": "https://www.cch-sur.unam.mx/Recursos Profes/frame1.html"
+            },
+            {
+              "sub_seccion": "Programas",
+              "url": "https://www.cch.unam.mx/programasestudio"
+            },
+            {
+              "sub_seccion": "Becas",
+              "url": "https://www.cch-sur.unam.mx/pdf/info_becas25.pdf"
+            },
+            {
+              "sub_seccion": "Calendario Escolar",
+              "url": "https://www.cch.unam.mx/calendario-escolar"
+            }
+          ]
+        },
+        {
+          "seccion": "Profesores",
+          "url": null,
+          "sub_secciones": [
+            {
+              "sub_seccion": "Plataforma",
+              "url": "https://plataforma.cch.unam.mx/estudiantil/"
+            },
+            {
+              "sub_seccion": "Programas de Estimulos",
+              "url": "https://www.cch.unam.mx/estimulos"
+            },
+            {
+              "sub_seccion": "Inscripciones a curso",
+              "url": "http://132.248.122.4/cursos_sur/inscripcion"
+            },
+            {
+              "sub_seccion": "Evaluación a Curso",
+              "url": "http://132.248.122.4/cursos_sur/cuestionario"
+            },
+            {
+              "sub_seccion": "Listas Jerarquizadas",
+              "url": "https://www.cch-sur.unam.mx/listas_jerarquizadas/frame_listas.html"
+            },
+            {
+              "sub_seccion": "Capturar Calificaciones DGAE",
+              "url": "https://www.dgae-siae.unam.mx/"
+            }
+          ]
+        },
+        {
+          "seccion": "Servicios",
+          "url": null,
+          "sub_secciones": [
+            {
+              "sub_seccion": "Control Escolar",
+              "url": "http://132.248.86.150"
+            },
+            {
+              "sub_seccion": "PC-Puma",
+              "url": "https://pcpuma.unam.mx/"
+            },
+            {
+              "sub_seccion": "Mediateca",
+              "url": "https://sites.google.com/view/mediatecalabscchsur"
+            },
+            {
+              "sub_seccion": "Laboratorios",
+              "url": "https://www.cch-sur.unam.mx/laboratorios/index.html"
+            }
+          ]
+        },
+        {
+          "seccion": "Seguridad",
+          "url": null,
+          "sub_secciones": [
+            {
+              "sub_seccion": "Protocolo por Arma",
+              "url": "https://www.cch-sur.unam.mx/pdf/P_Arma.pdf"
+            },
+            {
+              "sub_seccion": "Protocolo por Violencia al Interior",
+              "url": "https://www.cch-sur.unam.mx/pdf/P_Violencia_Interior.pdf"
+            },
+            {
+              "sub_seccion": "Protocolo por Violencia al Exterior",
+              "url": "https://www.cch-sur.unam.mx/pdf/P_Violencia_Exterior.pdf"
+            },
+            {
+              "sub_seccion": "Protocolo Botones de Pánico",
+              "url": "https://www.cch-sur.unam.mx/pdf/P_Botones.pdf"
+            },
+            {
+              "sub_seccion": "Protocolo por Violencia Digital",
+              "url": "https://www.cch-sur.unam.mx/pdf/P_Digital.pdf"
+            },
+            {
+              "sub_seccion": "Protocolo por Explosivo",
+              "url": "https://www.cch-sur.unam.mx/pdf/P_Explosion.pdf"
+            },
+            {
+              "sub_seccion": "Protocolo por Incendio",
+              "url": "https://www.cch-sur.unam.mx/pdf/P_Incendio.pdf"
+            },
+            {
+              "sub_seccion": "Protocolo por Urgencia Médica",
+              "url": "https://www.cch-sur.unam.mx/pdf/P_Medica.pdf"
+            },
+            {
+              "sub_seccion": "Reporte Oficina Jurídica",
+              "url": "https://www.cch-sur.unam.mx/imagenes/of_juridica27.jpeg"
+            }
+          ]
+        },
+        {
+          "seccion": "Sitios UNAM",
+          "url": null,
+          "sub_secciones": [
+            {
+              "sub_seccion": "Derechos Universitarios",
+              "url": "https://www.defensoria.unam.mx/"
+            },
+            {
+              "sub_seccion": "Contrato Colectivo de Trabajo",
+              "url": "http://www.personalds.unam.mx/normatividad/contratos.htm"
+            },
+            {
+              "sub_seccion": "Universum",
+              "url": "http://www.universum.unam.mx/"
+            }
+          ]
+        },
+        {
+          "seccion": "Planteles CCH",
+          "url": null,
+          "sub_secciones": [
+            {
+              "sub_seccion": "DGCCH",
+              "url": "https://cch.unam.mx/"
+            },
+            {
+              "sub_seccion": "CCH Azcapotzalco",
+              "url": "https://www.cchazc.unam.mx/"
+            },
+            {
+              "sub_seccion": "CCH Naucalpan",
+              "url": "http://www.cch-naucalpan.unam.mx/V2018/"
+            },
+            {
+              "sub_seccion": "CCH Oriente",
+              "url": "http://www.cch-oriente.unam.mx/"
+            },
+            {
+              "sub_seccion": "CCH Vallejo",
+              "url": "http://www.cch-vallejo.unam.mx/"
+            }
+          ]
+        },
+        {
+          "seccion": "Directorio",
+          "url": null,
+          "sub_secciones": [
+            {
+              "sub_seccion": "Plantel Sur",
+              "url": "https://www.cch-sur.unam.mx/imagenes/directorio_27.jpeg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pagina": {
+    "url": "https://www.cch-sur.unam.mx/",
+    "meta": {
+      "titulo": "CCH Sur UNAM",
+      "descripcion": "Es uno de los catorce planteles del bachillerato de la UNAM. Oferta educativa de vanguardia. Aprender a aprender, aprender a hacer y aprender a ser.",
+      "idioma": "es",
+      "canonical": null
+    },
+    "navegacion": [
+      {
+        "tipo": "barra_navegacion",
+        "nombre": "main-nav",
+        "secciones": [
+          {
+            "seccion": "Alumnos",
+            "url": null,
+            "sub_secciones": [
+              {
+                "sub_seccion": "Plataforma",
+                "url": "https://plataforma.cch.unam.mx/estudiantil/"
+              },
+              {
+                "sub_seccion": "Control Escolar",
+                "url": "http://132.248.86.150"
+              },
+              {
+                "sub_seccion": "Historial Academico",
+                "url": "https://www.dgae-siae.unam.mx/www_gate.php"
+              },
+              {
+                "sub_seccion": "Guías",
+                "url": "https://www.cch-sur.unam.mx/Guías de Estudio/frame_guias.html"
+              },
+              {
+                "sub_seccion": "Recursos de Profesores",
+                "url": "https://www.cch-sur.unam.mx/Recursos Profes/frame1.html"
+              },
+              {
+                "sub_seccion": "Programas",
+                "url": "https://www.cch.unam.mx/programasestudio"
+              },
+              {
+                "sub_seccion": "Becas",
+                "url": "https://www.cch-sur.unam.mx/pdf/info_becas25.pdf"
+              },
+              {
+                "sub_seccion": "Calendario Escolar",
+                "url": "https://www.cch.unam.mx/calendario-escolar"
+              }
+            ]
+          },
+          {
+            "seccion": "Profesores",
+            "url": null,
+            "sub_secciones": [
+              {
+                "sub_seccion": "Plataforma",
+                "url": "https://plataforma.cch.unam.mx/estudiantil/"
+              },
+              {
+                "sub_seccion": "Programas de Estimulos",
+                "url": "https://www.cch.unam.mx/estimulos"
+              },
+              {
+                "sub_seccion": "Inscripciones a curso",
+                "url": "http://132.248.122.4/cursos_sur/inscripcion"
+              },
+              {
+                "sub_seccion": "Evaluación a Curso",
+                "url": "http://132.248.122.4/cursos_sur/cuestionario"
+              },
+              {
+                "sub_seccion": "Listas Jerarquizadas",
+                "url": "https://www.cch-sur.unam.mx/listas_jerarquizadas/frame_listas.html"
+              },
+              {
+                "sub_seccion": "Capturar Calificaciones DGAE",
+                "url": "https://www.dgae-siae.unam.mx/"
+              }
+            ]
+          },
+          {
+            "seccion": "Servicios",
+            "url": null,
+            "sub_secciones": [
+              {
+                "sub_seccion": "Control Escolar",
+                "url": "http://132.248.86.150"
+              },
+              {
+                "sub_seccion": "PC-Puma",
+                "url": "https://pcpuma.unam.mx/"
+              },
+              {
+                "sub_seccion": "Mediateca",
+                "url": "https://sites.google.com/view/mediatecalabscchsur"
+              },
+              {
+                "sub_seccion": "Laboratorios",
+                "url": "https://www.cch-sur.unam.mx/laboratorios/index.html"
+              }
+            ]
+          },
+          {
+            "seccion": "Seguridad",
+            "url": null,
+            "sub_secciones": [
+              {
+                "sub_seccion": "Protocolo por Arma",
+                "url": "https://www.cch-sur.unam.mx/pdf/P_Arma.pdf"
+              },
+              {
+                "sub_seccion": "Protocolo por Violencia al Interior",
+                "url": "https://www.cch-sur.unam.mx/pdf/P_Violencia_Interior.pdf"
+              },
+              {
+                "sub_seccion": "Protocolo por Violencia al Exterior",
+                "url": "https://www.cch-sur.unam.mx/pdf/P_Violencia_Exterior.pdf"
+              },
+              {
+                "sub_seccion": "Protocolo Botones de Pánico",
+                "url": "https://www.cch-sur.unam.mx/pdf/P_Botones.pdf"
+              },
+              {
+                "sub_seccion": "Protocolo por Violencia Digital",
+                "url": "https://www.cch-sur.unam.mx/pdf/P_Digital.pdf"
+              },
+              {
+                "sub_seccion": "Protocolo por Explosivo",
+                "url": "https://www.cch-sur.unam.mx/pdf/P_Explosion.pdf"
+              },
+              {
+                "sub_seccion": "Protocolo por Incendio",
+                "url": "https://www.cch-sur.unam.mx/pdf/P_Incendio.pdf"
+              },
+              {
+                "sub_seccion": "Protocolo por Urgencia Médica",
+                "url": "https://www.cch-sur.unam.mx/pdf/P_Medica.pdf"
+              },
+              {
+                "sub_seccion": "Reporte Oficina Jurídica",
+                "url": "https://www.cch-sur.unam.mx/imagenes/of_juridica27.jpeg"
+              }
+            ]
+          },
+          {
+            "seccion": "Sitios UNAM",
+            "url": null,
+            "sub_secciones": [
+              {
+                "sub_seccion": "Derechos Universitarios",
+                "url": "https://www.defensoria.unam.mx/"
+              },
+              {
+                "sub_seccion": "Contrato Colectivo de Trabajo",
+                "url": "http://www.personalds.unam.mx/normatividad/contratos.htm"
+              },
+              {
+                "sub_seccion": "Universum",
+                "url": "http://www.universum.unam.mx/"
+              }
+            ]
+          },
+          {
+            "seccion": "Planteles CCH",
+            "url": null,
+            "sub_secciones": [
+              {
+                "sub_seccion": "DGCCH",
+                "url": "https://cch.unam.mx/"
+              },
+              {
+                "sub_seccion": "CCH Azcapotzalco",
+                "url": "https://www.cchazc.unam.mx/"
+              },
+              {
+                "sub_seccion": "CCH Naucalpan",
+                "url": "http://www.cch-naucalpan.unam.mx/V2018/"
+              },
+              {
+                "sub_seccion": "CCH Oriente",
+                "url": "http://www.cch-oriente.unam.mx/"
+              },
+              {
+                "sub_seccion": "CCH Vallejo",
+                "url": "http://www.cch-vallejo.unam.mx/"
+              }
+            ]
+          },
+          {
+            "seccion": "Directorio",
+            "url": null,
+            "sub_secciones": [
+              {
+                "sub_seccion": "Plantel Sur",
+                "url": "https://www.cch-sur.unam.mx/imagenes/directorio_27.jpeg"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "encabezados": {
+      "h2": [
+        "Información General",
+        "Comunidad CCH",
+        "Recursos para el Alumno",
+        "Publicaciones",
+        "Gacetas Unam",
+        "Ubicación"
+      ],
+      "h4": [
+        "Colegio de Ciencias y Humanidades Plantel Sur"
+      ]
+    },
+    "contacto": {
+      "redes_sociales": {
+        "facebook": [
+          "https://www.facebook.com/cchplantelsuroficial/"
+        ],
+        "twitter": [
+          "https://twitter.com/cchsur_oficial"
+        ],
+        "youtube": [
+          "https://www.youtube.com/c/CCHSurOficial",
+          "https://www.youtube.com/channel/UCKFCtRJLBMi4Zwv7tNn1iMA/videos"
+        ],
+        "instagram": [
+          "https://www.instagram.com/cchsur_oficial/"
+        ],
+        "tiktok": [
+          "https://www.tiktok.com/@cchsuroficial"
+        ]
+      }
+    },
+    "secciones": [
+      {
+        "seccion_num": 1,
+        "tipo": "seccion",
+        "nivel": 2,
+        "encabezado": "Información General",
+        "tarjetas": [
+          {
+            "tarjeta_num": 1,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Diálogos Académicos",
+            "enlace": "https://www.cch-sur.unam.mx/imagenes/dialogos_acad_b.jpeg",
+            "tipo_enlace": "imagen",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/dialogos_acad_b.jpeg",
+            "imagen_alt": "cultura"
+          },
+          {
+            "tarjeta_num": 2,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Agenda Cultural Diciembre",
+            "enlace": "https://www.cch-sur.unam.mx/pdf/agenda_cultural_dic_27-1.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/agenda_cultural_dic_27-1b.jpg",
+            "imagen_alt": "cultura"
+          },
+          {
+            "tarjeta_num": 3,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Convocatoria FREM 2026",
+            "enlace": "https://www.cch-sur.unam.mx/pdf/frem_27-1.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/frem_27-1b.jpg",
+            "imagen_alt": "frem"
+          },
+          {
+            "tarjeta_num": 4,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Autenticación de Correo Institucional",
+            "enlace": "https://www.cch-sur.unam.mx/pdf/Microsoft_Authenticator.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/Authenticator.jpg",
+            "imagen_alt": "correo"
+          },
+          {
+            "tarjeta_num": 5,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Erradicación de la Violencia",
+            "enlace": "https://www.cch-sur.unam.mx/pdf/circular_atendida_(nirm).pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/circular_atendidas.jpg",
+            "imagen_alt": "nirm"
+          },
+          {
+            "tarjeta_num": 6,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Manual de Servicios",
+            "enlace": "https://www.cch-sur.unam.mx/pdf/manual_servicios_26.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/manual_servicios_27b.jpg",
+            "imagen_alt": "servicios"
+          },
+          {
+            "tarjeta_num": 7,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Prevención y Autocuidado",
+            "enlace": "https://www.cch-sur.unam.mx/b2027/suplementos/5-Prevencion_Autocuidado_CCHero.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/b2027/suplementos/5-Prevencion_Autocuidado_CCHero.jpg",
+            "imagen_alt": "prevencion"
+          },
+          {
+            "tarjeta_num": 8,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Código de Ética",
+            "enlace": "https://www.cch-sur.unam.mx/b2027/suplementos/6-Codigo_etica.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/b2027/suplementos/6-Codigo_etica.jpg",
+            "imagen_alt": "etica"
+          },
+          {
+            "tarjeta_num": 9,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Medidas Generales. contra la Violencia de Género",
+            "enlace": "https://www.cch-sur.unam.mx/b2027/suplementos/7-Medidas_generales_prevenir_violencia_genero.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/b2027/suplementos/7-Medidas_generales_prevenir_violencia_genero.jpg",
+            "imagen_alt": "vs violencia"
+          },
+          {
+            "tarjeta_num": 10,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Cuida tu Salud Física y Mental",
+            "enlace": "https://www.cch-sur.unam.mx/b2027/suplementos/8-Programas_Cuida_Salud_Fisica_Mental.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/b2027/suplementos/8-Programas_Cuida_Salud_Fisica_Mental.jpg",
+            "imagen_alt": "salud"
+          },
+          {
+            "tarjeta_num": 11,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Materiales Talleres",
+            "enlace": "https://www.cch-sur.unam.mx/pdf/programas_que_cuidan_2025.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/programas_cuidan_25b.jpg",
+            "imagen_alt": "foto"
+          },
+          {
+            "tarjeta_num": 12,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Rutas de atención Violencia de Género",
+            "enlace": "https://www.cch-sur.unam.mx/imagenes/violencia.jpeg",
+            "tipo_enlace": "imagen",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/violencia.jpeg",
+            "imagen_alt": "talleres"
+          },
+          {
+            "tarjeta_num": 13,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Prevención y Autocuidado",
+            "enlace": "https://www.cch-sur.unam.mx/pdf/autocuidado_27.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/b2027/suplementos/autocuidado_27b.jpg",
+            "imagen_alt": "autocuidado"
+          },
+          {
+            "tarjeta_num": 14,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Código de Ética y Equidad de Género",
+            "enlace": "https://www.cch-sur.unam.mx/b2026/codigo_etica/5_etica_gen.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/b2026/codigo_etica/PORTADA.jpg"
+          },
+          {
+            "tarjeta_num": 15,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Protocolo de Atención Integral",
+            "enlace": "https://www.cch-sur.unam.mx/b2026/protocolo_gen/6_protocolo_genero.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/b2026/protocolo_gen/PORTADA.jpg"
+          },
+          {
+            "tarjeta_num": 16,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Catálogo Patrimonio Cultural UNAM",
+            "enlace": "https://datosabiertos.unam.mx/patrimonio/",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/datos_abiertos.jpg",
+            "imagen_alt": "Profoce"
+          },
+          {
+            "tarjeta_num": 17,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Prevención de la Violencia de Género",
+            "enlace": "https://www.cch-sur.unam.mx/b2026/prev_violencia/7_prevencion_violencia.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/b2026/prev_violencia/PORTADA.jpg"
+          }
+        ]
+      },
+      {
+        "seccion_num": 2,
+        "tipo": "seccion",
+        "nivel": 2,
+        "encabezado": "Comunidad CCH",
+        "parrafos": [
+          "Secretaría Académica",
+          "Secretaría Docente"
+        ],
+        "apartados": [
+          {
+            "apartado_num": 1,
+            "nombre": "Alumnos",
+            "items": [
+              {
+                "item_num": 1,
+                "texto": "Tutores de 2do. semestre",
+                "enlace": "https://www.cch-sur.unam.mx/pdf/tutores_segundo_sem_2026-2.pdf",
+                "tipo_enlace": "documento"
+              },
+              {
+                "item_num": 2,
+                "texto": "Tutores de 4to. semestre",
+                "enlace": "https://www.cch-sur.unam.mx/pdf/tutores_cuarto_sem_2026-2.pdf",
+                "tipo_enlace": "documento"
+              },
+              {
+                "item_num": 3,
+                "texto": "Tutores de 6to. semestre",
+                "enlace": "https://www.cch-sur.unam.mx/pdf/tutores_sexto_sem_2026-2.pdf",
+                "tipo_enlace": "documento"
+              },
+              {
+                "item_num": 4,
+                "texto": "Mapa del Plantel",
+                "enlace": "https://www.cch-sur.unam.mx/recorrido-cch-sur.html",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 5,
+                "texto": "Calendario Escolar",
+                "enlace": "https://www.cch.unam.mx/calendario-escolar",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 6,
+                "texto": "Correo Institucional",
+                "enlace": "https://www.cch.unam.mx/correoinstitucional",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 7,
+                "texto": "Transporte Público para llegar",
+                "enlace": "https://www.cch-sur.unam.mx/Banner_pdf/transporte.pdf",
+                "tipo_enlace": "documento"
+              },
+              {
+                "item_num": 8,
+                "texto": "Liga PROUNAM",
+                "enlace": "https://innovaoe.dgoae.unam.mx/PortalOAE",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 9,
+                "texto": "Souvenirs Oficiales",
+                "enlace": "https://forms.office.com/Pages/ResponsePage.aspx?id=YOR_CDhp3kqybwMxqIKcMPcxNj6uXE9PuWL-5O6LF_ZUNEtDRlNTS1lYVFZXWVVONkhEMVhGQ0pGRy4u",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 10,
+                "texto": "Recurso Asignatura de Química",
+                "enlace": "https://margaritalezama.wixsite.com/margaritalezama",
+                "tipo_enlace": "pagina"
+              }
+            ]
+          },
+          {
+            "apartado_num": 2,
+            "nombre": "Académic@s",
+            "items": [
+              {
+                "item_num": 1,
+                "texto": "Prórroga 2027-2",
+                "enlace": "https://www.cch-sur.unam.mx/pdf/prorroga_2027-2.pdf",
+                "tipo_enlace": "documento"
+              },
+              {
+                "item_num": 2,
+                "texto": "Listas Jerarquizadas 2027-2",
+                "enlace": "https://www.cch-sur.unam.mx/listas_jerarquizadas/frame_listas.html",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 3,
+                "texto": "Calendario Sec. Académica 2027-1",
+                "enlace": "https://www.cch-sur.unam.mx/pdf/calendario-SA-27-2.pdf",
+                "tipo_enlace": "documento"
+              },
+              {
+                "item_num": 4,
+                "texto": "Inducción para Docentes de Nuevo Ingreso",
+                "enlace": "https://www.cch-sur.unam.mx/pdf/induccion_docentes_nvo_ingreso.pdf",
+                "tipo_enlace": "documento"
+              },
+              {
+                "item_num": 5,
+                "texto": "Acuerdo CT Críterios de Evaluación de Profesores de Asignatura",
+                "enlace": "https://www.cch-sur.unam.mx/pdf/acuerdo_evaluacion_asig.pdf",
+                "tipo_enlace": "documento"
+              },
+              {
+                "item_num": 6,
+                "texto": "Infografía de Promoción A->B // Formato AQUÍ",
+                "enlace": "https://www.cch-sur.unam.mx/imagenes/prom_AB_23.jpeg",
+                "tipo_enlace": "imagen"
+              },
+              {
+                "item_num": 7,
+                "texto": "Promoción de Opciones Técnicas, Idiomas y Educación Física",
+                "enlace": "https://www.cch-sur.unam.mx/imagenes/promocionAB.jpg",
+                "tipo_enlace": "imagen"
+              },
+              {
+                "item_num": 8,
+                "texto": "Registro interno PEPASIG 2026",
+                "enlace": "https://www.cch-sur.unam.mx/pdf/pepasig-2026-1.pdf",
+                "tipo_enlace": "documento"
+              },
+              {
+                "item_num": 9,
+                "texto": "Registro PEPASIG",
+                "enlace": "https://dgapa.unam.mx/index.php/estimulos/pepasig",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 10,
+                "texto": "Prácticas de Campo 2027-1 // Reglamento interno AQUí",
+                "enlace": "https://www.cch-sur.unam.mx/imagenes/practicas_de_campo_27-1.jpeg",
+                "tipo_enlace": "imagen"
+              },
+              {
+                "item_num": 11,
+                "texto": "Formato de Seguro - Prácticas de Campo",
+                "enlace": "https://www.cch-sur.unam.mx/doctos/formato_dgpu_practicas_de_campo_ago_26.xls",
+                "tipo_enlace": "documento"
+              },
+              {
+                "item_num": 12,
+                "texto": "Listados CAD",
+                "enlace": "http://seplan.cch.unam.mx/reporte_resultados_cad/",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 13,
+                "texto": "Plantilla para Impartición de Cursos",
+                "enlace": "https://www.cch-sur.unam.mx/doctos/plantilla_diseño_cursos_26_tacur_V2.docx",
+                "tipo_enlace": "documento"
+              },
+              {
+                "item_num": 14,
+                "texto": "Descarga de constancias / Ver video",
+                "enlace": "http://132.248.122.4/cursos_sur/constancias",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 15,
+                "texto": "Registro de solicitudes de cursos locales",
+                "enlace": "http://132.248.122.4/cursos_sur/solicitudcursos",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 16,
+                "texto": "Inscripción a cursos locales",
+                "enlace": "http://132.248.122.4/cursos_sur/inscripcion",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 17,
+                "texto": "Cuestionario de evaluación de cursos locales",
+                "enlace": "http://132.248.122.4/cursos_sur/cuestionario",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 18,
+                "texto": "Impartidores de cursos locales",
+                "enlace": "https://www.cch-sur.unam.mx/impartidores/index.html",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 19,
+                "texto": "Descarga de constancias electrónicas de cursos locales",
+                "enlace": "http://132.248.122.4/cursos_sur/constancias",
+                "tipo_enlace": "pagina"
+              },
+              {
+                "item_num": 20,
+                "texto": "Inscripción a cursos TACUR (central)",
+                "enlace": "http://www.cch.unam.mx/tacur",
+                "tipo_enlace": "pagina"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "seccion_num": 3,
+        "tipo": "seccion",
+        "nivel": 2,
+        "encabezado": "Recursos para el Alumno",
+        "tarjetas": [
+          {
+            "tarjeta_num": 1,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Geografía",
+            "enlace": "https://www.cch-sur.unam.mx/pdf/geografia_cine27-1.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/geografia_cine_27-1.jpg",
+            "imagen_alt": "infoab"
+          },
+          {
+            "tarjeta_num": 2,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Matemáticas III",
+            "enlace": "https://www.geogebra.org/m/hpqyzjet",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/infocab_geolibro_26b.jpg",
+            "imagen_alt": "geolibro"
+          },
+          {
+            "tarjeta_num": 3,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Seminario del Acuario",
+            "enlace": "https://www.cch-sur.unam.mx/pdf/infocab_pb200525.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/infocab_pb200525.jpg",
+            "imagen_alt": "infocab"
+          },
+          {
+            "tarjeta_num": 4,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Creación de Correo Institucional",
+            "enlace": "https://www.cch.unam.mx/correoinstitucional",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/correo_institucional21.jpg"
+          },
+          {
+            "tarjeta_num": 5,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Derechos Universitarios",
+            "enlace": "https://www.defensoria.unam.mx/",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/defensoria_bueno1.png"
+          },
+          {
+            "tarjeta_num": 6,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Recursos Profesores",
+            "enlace": "https://www.cch-sur.unam.mx/Recursos Profes/frame1.html",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/recursos_prof_bueno.png"
+          },
+          {
+            "tarjeta_num": 7,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Memórica",
+            "enlace": "https://memoricamexico.gob.mx/",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/memorica_23b.jpg"
+          },
+          {
+            "tarjeta_num": 8,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Siladin-Material",
+            "enlace": "https://www.youtube.com/channel/UCKFCtRJLBMi4Zwv7tNn1iMA/videos",
+            "tipo_enlace": "red_social",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/boton_sila_bueno.png"
+          },
+          {
+            "tarjeta_num": 9,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Recursos Digítales",
+            "enlace": "https://www.cch.unam.mx/recursos",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/recurso_dig_bueno.png"
+          },
+          {
+            "tarjeta_num": 10,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Aula Virtual",
+            "enlace": "https://www.cch.unam.mx/aulas-virtuales",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/aula_virtual_bueno.png"
+          },
+          {
+            "tarjeta_num": 11,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Guías de Estudio",
+            "enlace": "https://www.cch-sur.unam.mx/Guías de Estudio/frame_guias.html",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/guia_buen1.png"
+          },
+          {
+            "tarjeta_num": 12,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Protocolo casos de Violencia",
+            "enlace": "https://www.cch-sur.unam.mx/Banner_pdf/prot_unam.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/prot_genero18.jpg"
+          }
+        ]
+      },
+      {
+        "seccion_num": 4,
+        "tipo": "seccion",
+        "nivel": 2,
+        "encabezado": "Publicaciones",
+        "tarjetas": [
+          {
+            "tarjeta_num": 1,
+            "tipo_contenido": "tarjeta",
+            "titulo": "rev quim 4",
+            "enlace": "https://www.cch-sur.unam.mx/pdf/rev_quim_4.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/rev_quim_4.jpg"
+          },
+          {
+            "tarjeta_num": 2,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Pasos 971",
+            "enlace": "https://www.cch-sur.unam.mx/pasos/2026/971/971.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/pasos/2026/971/971.jpg",
+            "imagen_alt": "Pasos 971"
+          },
+          {
+            "tarjeta_num": 3,
+            "tipo_contenido": "tarjeta",
+            "titulo": "pluralidades",
+            "enlace": "https://www.cch-sur.unam.mx/Banner_pdf/pluralidades.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/plura.jpg"
+          },
+          {
+            "tarjeta_num": 4,
+            "tipo_contenido": "tarjeta",
+            "titulo": "imaginatta",
+            "enlace": "https://www.cch.unam.mx/publicaciones/imaginatta",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/imaginatta_19b.jpg"
+          },
+          {
+            "tarjeta_num": 5,
+            "tipo_contenido": "tarjeta",
+            "titulo": "Fémine",
+            "enlace": "https://www.cch-sur.unam.mx/femine/2024/03/Femine_3 1.pdf",
+            "tipo_enlace": "documento",
+            "imagen": "https://www.cch-sur.unam.mx/femine/2024/03/03.jpg",
+            "imagen_alt": "Fémine"
+          }
+        ]
+      },
+      {
+        "seccion_num": 5,
+        "tipo": "seccion",
+        "nivel": 2,
+        "encabezado": "Gacetas Unam",
+        "tarjetas": [
+          {
+            "tarjeta_num": 1,
+            "tipo_contenido": "tarjeta",
+            "titulo": "revista.unam.mx",
+            "enlace": "https://www.revista.unam.mx/",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/rdu18.jpg"
+          },
+          {
+            "tarjeta_num": 2,
+            "tipo_contenido": "tarjeta",
+            "titulo": "revistas.unam.mx",
+            "enlace": "http://www.revistas.unam.mx/front/?q=es",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/revistas_unam.jpg"
+          },
+          {
+            "tarjeta_num": 3,
+            "tipo_contenido": "tarjeta",
+            "titulo": "gaceta.unam.mx",
+            "enlace": "https://www.gaceta.unam.mx/",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/gaceta_unam.jpg"
+          },
+          {
+            "tarjeta_num": 4,
+            "tipo_contenido": "tarjeta",
+            "titulo": "newsletter colegio",
+            "enlace": "https://www.cch.unam.mx/comunidad/newsletter-colegio",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/news_dgcch.jpg"
+          },
+          {
+            "tarjeta_num": 5,
+            "tipo_contenido": "tarjeta",
+            "titulo": "mediacionescch.com",
+            "enlace": "https://mediacionescch.com/",
+            "tipo_enlace": "pagina",
+            "imagen": "https://www.cch-sur.unam.mx/imagenes/boton_mediaciones22.jpg"
+          }
+        ]
+      },
+      {
+        "seccion_num": 6,
+        "tipo": "seccion",
+        "nivel": 2,
+        "encabezado": "Ubicación",
+        "contenido": [
+          "Colegio de Ciencias y Humanidades Plantel Sur"
+        ]
+      }
+    ],
+    "pie_de_pagina": {
+      "tipo": "pie_de_pagina",
+      "texto": "Cataratas y Llanura S/N. Col. Jardines del Pedregal, Coyoacán, C.P. 04500, CDMX,\nHecho en México,\ntodos los derechos reservados 2026. Esta página puede ser reproducida con\nfines no lucrativos, siempre y cuando no se mutile,\nse cite la fuente completa con su dirección electrónica. De otra forma, requiere permiso previo por escrito de la institución.\nAdministrado por el Departamento de Sistemas\nAviso de Privacidad Integral\n-\nAviso de Privacidad Simplificado\n-\nAviso de Privacidad CCTV\n-\nAviso de Privacidad Control de Acceso Mayores\n-\nAviso de Privacidad Control de Acceso Menores\n-\nDocumento de Seguridad",
+      "lineas": [
+        "Cataratas y Llanura S/N. Col. Jardines del Pedregal, Coyoacán, C.P. 04500, CDMX,\nHecho en México, todos los derechos reservados 2026. Esta página puede ser reproducida con\nfines no lucrativos, siempre y cuando no se mutile, se cite la fuente completa con su dirección electrónica. De otra forma, requiere permiso previo por escrito de la institución. Administrado por el Departamento de Sistemas Aviso de Privacidad Integral - Aviso de Privacidad Simplificado - Aviso de Privacidad CCTV - Aviso de Privacidad Control de Acceso Mayores - Aviso de Privacidad Control de Acceso Menores - Documento de Seguridad"
+      ],
+      "enlaces": [
+        {
+          "texto": "Aviso de Privacidad Integral",
+          "enlace": "https://www.cch-sur.unam.mx/pdf/Aviso_Privacidad_Integral_gral_w.pdf",
+          "tipo_enlace": "documento"
+        },
+        {
+          "texto": "Aviso de Privacidad Simplificado",
+          "enlace": "https://www.cch-sur.unam.mx/pdf/Aviso_Privacidad_Simplificado_w.pdf",
+          "tipo_enlace": "documento"
+        },
+        {
+          "texto": "Aviso de Privacidad CCTV",
+          "enlace": "https://www.cch-sur.unam.mx/pdf/AP_CCTV_w.pdf",
+          "tipo_enlace": "documento"
+        },
+        {
+          "texto": "Aviso de Privacidad Control de Acceso Mayores",
+          "enlace": "https://www.cch-sur.unam.mx/pdf/AP_Acceso_Mayores_w.pdf",
+          "tipo_enlace": "documento"
+        },
+        {
+          "texto": "Aviso de Privacidad Control de Acceso Menores",
+          "enlace": "https://www.cch-sur.unam.mx/pdf/AP_Acceso_Menores_w.pdf",
+          "tipo_enlace": "documento"
+        },
+        {
+          "texto": "Documento de Seguridad",
+          "enlace": "https://www.cch-sur.unam.mx/pdf/Doc_seguridad_CCHS_V1.00_aprob_2022.pdf",
+          "tipo_enlace": "documento"
+        }
+      ]
+    },
+    "enlaces_internos": [
+      "https://www.cch-sur.unam.mx/",
+      "https://www.cch-sur.unam.mx/Guías de Estudio/frame_guias.html",
+      "https://www.cch-sur.unam.mx/Recursos Profes/frame1.html",
+      "https://www.cch-sur.unam.mx/listas_jerarquizadas/frame_listas.html",
+      "https://www.cch-sur.unam.mx/laboratorios/index.html",
+      "https://www.cch-sur.unam.mx/recorrido-cch-sur.html",
+      "https://www.cch-sur.unam.mx/impartidores/index.html"
+    ]
+  }
+}

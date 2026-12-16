@@ -1,17 +1,15 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useMotion } from './motion'
-import { placeholder } from './placeholders'
+import { navSections } from '../content/cchSurData'
 
 const logo = '/assets/logo-cch-sur-oro.png'
-
-type MenuId = 'a' | 'b' | 'alumnos'
 
 export function SiteHeader({ inert }: { inert?: boolean }) {
   const { pathname } = useLocation()
   const landing = pathname === '/'
   const { reduced } = useMotion()
-  const [menu, setMenu] = useState<MenuId | null>(null)
+  const [menu, setMenu] = useState<string | null>(null)
   const [searchOpen, setSearchOpen] = useState(false)
   const [navOpen, setNavOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
@@ -81,7 +79,7 @@ export function SiteHeader({ inert }: { inert?: boolean }) {
   }, [])
 
   const solid = scrolled || menuOpen
-  const toggleMenu = (id: MenuId) => {
+  const toggleMenu = (id: string) => {
     setSearchOpen(false)
     setMenu((current) => (current === id ? null : id))
   }
@@ -113,73 +111,34 @@ export function SiteHeader({ inert }: { inert?: boolean }) {
           </Link>
         </div>
         <ul className={navOpen ? 'nav open' : 'nav'} id="nav">
-          <li className="drop">
-            <button className="nav-btn" type="button" aria-expanded={menu === 'a'} onClick={() => toggleMenu('a')}>
-              Sección A
-            </button>
-            <div className="mega" hidden={menu !== 'a'}>
-              <img className="ph" src={placeholder('#c5d0dc', 400, 240)} alt="" />
-              <div>
-                <h2>Comunidad y bienestar</h2>
-                <Link className="who" to="/#avisos">
-                  Ver más <i aria-hidden="true">→</i>
-                </Link>
+          {navSections.map((section) => (
+            <li className="drop" key={section.seccion}>
+              <button
+                className="nav-btn"
+                type="button"
+                aria-expanded={menu === section.seccion}
+                onClick={() => toggleMenu(section.seccion)}
+              >
+                {section.seccion}
+              </button>
+              <div className="mega mega-list" hidden={menu !== section.seccion}>
+                <div>
+                  <h2>{section.seccion}</h2>
+                </div>
+                <ul>
+                  {section.sub_secciones.map((sub) => (
+                    <li key={sub.sub_seccion}>
+                      {sub.url ? (
+                        <a href={sub.url} target="_blank" rel="noopener noreferrer">{sub.sub_seccion}</a>
+                      ) : (
+                        <span>{sub.sub_seccion}</span>
+                      )}
+                    </li>
+                  ))}
+                </ul>
               </div>
-              <ul>
-                <li><Link to="/#avisos">Orientación</Link></li>
-                <li><Link to="/#avisos">Bienestar estudiantil</Link></li>
-                <li><Link to="/#avisos">Actividades culturales</Link></li>
-              </ul>
-            </div>
-          </li>
-          <li className="drop">
-            <button className="nav-btn" type="button" aria-expanded={menu === 'b'} onClick={() => toggleMenu('b')}>
-              Sección B
-            </button>
-            <div className="mega" hidden={menu !== 'b'}>
-              <img className="ph" src={placeholder('#b7c4d4', 400, 240)} alt="" />
-              <div>
-                <h2>Vida académica</h2>
-                <Link className="who" to="/#experiencia">
-                  Ver más <i aria-hidden="true">→</i>
-                </Link>
-              </div>
-              <ul>
-                <li><Link to="/#experiencia">Asesorías</Link></li>
-                <li><Link to="/#experiencia">Talleres</Link></li>
-                <li><Link to="/#experiencia">Recursos de estudio</Link></li>
-              </ul>
-            </div>
-          </li>
-          <li className="drop">
-            <button
-              className="nav-btn"
-              type="button"
-              aria-expanded={menu === 'alumnos'}
-              aria-controls="mega-alumnos"
-              onClick={() => toggleMenu('alumnos')}
-            >
-              Alumnos
-            </button>
-            <div className="mega mega-list" id="mega-alumnos" hidden={menu !== 'alumnos'}>
-              <div>
-                <h2>Alumnos</h2>
-                <Link className="who" to="/alumnos">
-                  Ir a alumnos <i aria-hidden="true">→</i>
-                </Link>
-              </div>
-              <ul>
-                {['Plataforma', 'Control Escolar', 'Historial Académico', 'Guías', 'Recursos de Profesores', 'Programas', 'Becas', 'Calendario Escolar'].map((label) => (
-                  <li key={label}>
-                    <a href="#" onClick={(event) => event.preventDefault()}>{label}</a>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </li>
-          <li>
-            <Link className="nav-link" to="/#ubicacion">Calendario</Link>
-          </li>
+            </li>
+          ))}
         </ul>
         <button
           className="search-split"
