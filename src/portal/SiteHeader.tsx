@@ -11,7 +11,6 @@ export function SiteHeader({ inert }: { inert?: boolean }) {
   const { reduced } = useMotion()
   const [menu, setMenu] = useState<string | null>(null)
   const [searchOpen, setSearchOpen] = useState(false)
-  const [navOpen, setNavOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const [hidden, setHidden] = useState(false)
   const [query, setQuery] = useState('')
@@ -22,11 +21,10 @@ export function SiteHeader({ inert }: { inert?: boolean }) {
     setRoutePath(pathname)
     setMenu(null)
     setSearchOpen(false)
-    setNavOpen(false)
     setHidden(false)
   }
 
-  const menuOpen = navOpen || searchOpen || menu !== null
+  const menuOpen = searchOpen || menu !== null
   const headerHidden = reduced || landing ? false : hidden
 
   useEffect(() => {
@@ -56,7 +54,6 @@ export function SiteHeader({ inert }: { inert?: boolean }) {
       if (event.key === 'Escape') {
         setMenu(null)
         setSearchOpen(false)
-        setNavOpen(false)
       }
     }
     const onClick = (event: MouseEvent) => {
@@ -64,7 +61,6 @@ export function SiteHeader({ inert }: { inert?: boolean }) {
       if (!(target instanceof Element)) return
       if (target.closest('.mega a')) {
         setMenu(null)
-        setNavOpen(false)
         return
       }
       if (!target.closest('.drop')) setMenu(null)
@@ -92,53 +88,53 @@ export function SiteHeader({ inert }: { inert?: boolean }) {
     >
       <div className="header-inner">
         <div className="header-start">
-          <button
-            className="burger"
-            type="button"
-            aria-expanded={navOpen}
-            aria-controls="nav"
-            onClick={() => {
-              setNavOpen((open) => !open)
-              setHidden(false)
-            }}
-          >
-            <span className="burger-ico" aria-hidden="true" />
-            <span className="sr-only">Menú</span>
-          </button>
           <Link className="brand" to="/" aria-label="CCH Sur">
             <img src={logo} alt="" />
             CCH SUR
           </Link>
         </div>
-        <ul className={navOpen ? 'nav open' : 'nav'} id="nav">
-          {navSections.map((section) => (
-            <li className="drop" key={section.seccion}>
-              <button
-                className="nav-btn"
-                type="button"
-                aria-expanded={menu === section.seccion}
-                onClick={() => toggleMenu(section.seccion)}
-              >
-                {section.seccion}
-              </button>
-              <div className="mega mega-list" hidden={menu !== section.seccion}>
-                <div>
-                  <h2>{section.seccion}</h2>
+        <ul className="nav" id="nav">
+          {navSections.map((section) => {
+            const isAlumnos = section.seccion === 'Alumnos'
+            return (
+              <li className="drop" key={section.seccion}>
+                <button
+                  className="nav-btn"
+                  type="button"
+                  aria-expanded={menu === section.seccion}
+                  aria-controls={isAlumnos ? 'mega-alumnos' : undefined}
+                  onClick={() => toggleMenu(section.seccion)}
+                >
+                  {section.seccion}
+                </button>
+                <div
+                  className="mega mega-list"
+                  id={isAlumnos ? 'mega-alumnos' : undefined}
+                  hidden={menu !== section.seccion}
+                >
+                  <div>
+                    <h2>{section.seccion}</h2>
+                    {isAlumnos && (
+                      <Link className="who" to="/alumnos">
+                        Ir a alumnos <i aria-hidden="true">→</i>
+                      </Link>
+                    )}
+                  </div>
+                  <ul>
+                    {section.sub_secciones.map((sub) => (
+                      <li key={sub.sub_seccion}>
+                        {sub.url ? (
+                          <a href={sub.url} target="_blank" rel="noopener noreferrer">{sub.sub_seccion}</a>
+                        ) : (
+                          <span>{sub.sub_seccion}</span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                <ul>
-                  {section.sub_secciones.map((sub) => (
-                    <li key={sub.sub_seccion}>
-                      {sub.url ? (
-                        <a href={sub.url} target="_blank" rel="noopener noreferrer">{sub.sub_seccion}</a>
-                      ) : (
-                        <span>{sub.sub_seccion}</span>
-                      )}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </li>
-          ))}
+              </li>
+            )
+          })}
         </ul>
         <button
           className="search-split"

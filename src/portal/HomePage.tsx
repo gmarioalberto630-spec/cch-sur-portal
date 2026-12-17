@@ -222,14 +222,34 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="experience experience-solid" id="experiencia" aria-labelledby="experience-title">
-        <div className="experience-copy">
-          <h2 className="block-title" id="experience-title">Vive la experiencia CCH</h2>
-          <p>Un plantel con historia, arte y comunidad. Descubre los espacios que lo hacen único.</p>
+                              <section className="section experience-section" id="experiencia" aria-labelledby="experience-title">
+        <h2 className="block-title" id="experience-title">Recorrido virtual CCH Sur</h2>
+        <p className="section-intro">Un plantel con historia, arte y comunidad. Descubre los espacios que lo hacen único.</p>
+        <div className="experience experience-solid">
+          <div className="experience-preview">
+            <a
+              className="experience-preview-link"
+              href="https://www.cch-sur.unam.mx/marzipano/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Abrir recorrido virtual 360 del CCH Sur"
+            >
+              <iframe
+                className="experience-preview-frame"
+                src="https://www.cch-sur.unam.mx/marzipano/"
+                title="Vista previa del recorrido virtual CCH Sur"
+                loading="lazy"
+                tabIndex={-1}
+              />
+              <span className="experience-preview-overlay">
+                <span className="experience-preview-badge">Recorrido 360°</span>
+              </span>
+            </a>
+          </div>
+          <a className="who" href="https://www.cch-sur.unam.mx/recorrido-cch-sur.html" target="_blank" rel="noopener noreferrer">
+            Ver recorrido virtual <i aria-hidden="true">→</i>
+          </a>
         </div>
-        <a className="who" href="#ubicacion">
-          Ver ubicación <i aria-hidden="true">→</i>
-        </a>
       </section>
     </div>
   )

@@ -228,29 +228,21 @@
 
     .brand img { height: 42px; width: auto; display: block; }
 
-    .nav {
-      display: none;
+        .nav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
       margin: 0;
       padding: 0;
       list-style: none;
+      flex-wrap: nowrap;
+      min-width: 0;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
     }
-
-    /* El header usa backdrop-filter, que vuelve al header el bloque contenedor
-       de los position:fixed; por eso el menú declara su alto en vez de bottom:0. */
-    .nav.open {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 4px;
-      position: fixed;
-      z-index: 35;
-      inset: var(--header) 0 auto 0;
-      height: calc(100vh - var(--header));
-      height: calc(100dvh - var(--header));
-      padding: 28px;
-      background: var(--deep);
-      overflow: auto;
-    }
+    .nav::-webkit-scrollbar { display: none; }
 
     .nav-btn, .nav-link {
       display: inline-flex;
@@ -518,6 +510,9 @@
 
     .section {
       padding: 88px 28px;
+      max-width: 1320px;
+      margin-left: auto;
+      margin-right: auto;
     }
 
     .block-title {
@@ -897,8 +892,10 @@
 
     .experience {
       position: relative;
-      margin: 12px 28px 72px;
+      margin: 12px auto 72px;
       min-height: 520px;
+      max-width: 1264px;
+      width: calc(100% - 56px);
       color: #fff;
       display: flex;
       align-items: flex-end;
@@ -955,6 +952,8 @@
       gap: 28px;
       align-items: center;
       padding: 40px 28px 96px;
+      max-width: 1320px;
+      margin: 0 auto;
     }
 
     .band-copy {
@@ -1066,31 +1065,10 @@
     @media (min-width: 1200px) {
       .header-inner { grid-template-columns: auto 1fr auto; }
 
-      .nav {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: center;
+            .nav {
         gap: 28px;
-        position: static;
-        inset: auto;
-        padding: 0;
-        background: transparent;
+        justify-content: center;
         overflow: visible;
-      }
-
-      .nav.open {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 4px;
-        position: fixed;
-        inset: var(--header) 0 auto 0;
-        height: calc(100vh - var(--header));
-        height: calc(100dvh - var(--header));
-        padding: 28px;
-        background: var(--deep);
-        overflow: auto;
       }
 
       .mega {
@@ -1642,25 +1620,89 @@
 }
 .footer-socials a:hover { color: var(--deep); }
 
-/* Experience moved to end: solid color (no photo) */
+
+/* Experience with virtual tour preview */
 .experience.experience-solid {
-  min-height: 320px;
+  min-height: 0;
   background: var(--deep);
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  padding: 28px 28px 34px;
+  gap: 0;
 }
-.experience.experience-solid .experience-copy {
-  background: none;
-  text-align: center;
-  padding: 56px 36px 72px;
-  max-width: 720px;
+.experience-preview {
+  width: 100%;
+  max-width: 1040px;
   margin: 0 auto;
 }
-.experience.experience-solid .block-title,
-.experience.experience-solid p {
+.experience-preview-link {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  min-height: 260px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #001f45;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.22);
+}
+.experience-preview-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  pointer-events: none;
+}
+.experience-preview-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+  background: linear-gradient(180deg, rgba(0,20,50,0.06) 0%, rgba(0,20,50,0.12) 40%, rgba(0,20,50,0.55) 100%);
+}
+.experience-preview-badge,
+.experience-preview-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.experience-preview-badge {
+  background: rgba(255,255,255,0.92);
+  color: var(--deep);
+}
+.experience-preview-cta {
+  background: var(--gold);
+  color: #1a1a1a;
+}
+.experience-preview-link:hover .experience-preview-cta {
+  transform: translateY(-1px);
+}
+.experience-section .block-title,
+.experience-section .section-intro {
+  text-align: center;
   margin-left: auto;
   margin-right: auto;
 }
-.experience.experience-solid .experience-copy p {
-  color: #e8eef5;
+.experience-section .experience.experience-solid {
+  margin: 0;
+  width: 100%;
+  max-width: none;
+}
+.experience.experience-solid .who {
+  align-self: center;
+  margin: 18px auto 8px;
+}
+@media (max-width: 640px) {
+  .experience.experience-solid { padding: 16px; min-height: 0; }
+  .experience-preview-link { aspect-ratio: 4 / 3; min-height: 220px; }
+  .experience-preview-overlay { flex-direction: column; align-items: flex-start; justify-content: flex-end; }
 }
